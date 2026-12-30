@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eliteexposuresbyserg.github.io/sitemap.xml
