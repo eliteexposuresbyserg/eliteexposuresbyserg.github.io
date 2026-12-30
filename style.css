@@ -55,7 +55,10 @@ h3,.packages h2{font-size:clamp(25px,2.25vw,40px);margin:0;letter-spacing:-.045e
 .gallery,.packages{margin:52px 0 38px}
 figure{margin:0}
 .empty,.zoom img{display:grid;width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;place-content:center;background:radial-gradient(ellipse at 73% 46%,#34332f,#151513 65%,#101010);color:#c9c6bf}
-.empty:before{content:"+";font:32px Manrope;text-align:center;margin-bottom:8px}
+.empty{position:relative;aspect-ratio:16/9;justify-items:center;gap:14px;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 45%,#292825,#111 85%)}
+.empty span{position:absolute;top:8%;left:5%;color:var(--muted)}
+.empty svg{width:clamp(60px,7vw,110px);color:var(--paper)}
+.placeholder figcaption{font-size:12px;letter-spacing:.18em}
 figcaption{padding:16px 0}
 .zoom{display:block;cursor:zoom-in}
 dialog{border:1px solid var(--line);background:#101010}
@@ -143,8 +146,6 @@ form p{margin:0}
 form .button:disabled{background:#252525;color:#bbb}
 
 [hidden]{display:none!important}
-.study .zoom img{aspect-ratio:16/9}
-.study figure:nth-child(3) img{object-position:top}
 .spotlight,.about-page{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:7vw}
 .spotlight{background:radial-gradient(ellipse at 75% 60%,#282724,#101010 62%)}
 .spotlight img{width:60%;height:auto;justify-self:center}
