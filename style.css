@@ -142,4 +142,16 @@ form p{margin:0}
 [aria-invalid=true]{border-color:#ffb5a7;box-shadow:0 0 0 1px #ffb5a7}
 form .button:disabled{background:#252525;color:#bbb}
 
-.gallery .zoom img{aspect-ratio:16/9;object-position:center}.gallery .zoom img[src*="work-3-"]{object-position:top}
+[hidden]{display:none!important}
+.study .zoom img{aspect-ratio:16/9}
+.study figure:nth-child(3) img{object-position:top}
+.spotlight,.about-page{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:7vw}
+.spotlight{background:radial-gradient(ellipse at 75% 60%,#282724,#101010 62%)}
+.spotlight img{width:60%;height:auto;justify-self:center}
+.about-page img{width:100%;height:auto}
+.spotlight .button,.about-page .button,#about .button{margin-top:28px}
+#instructions,form [role=status]{font-size:14px}
+@media(max-width:720px){
+ .spotlight,.about-page{grid-template-columns:1fr;gap:44px}
+ .spotlight img{grid-row:1;width:35%;justify-self:start}
+}

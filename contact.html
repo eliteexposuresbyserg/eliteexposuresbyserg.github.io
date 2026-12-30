@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Shoot | Elite Exposures</title>
+
+<meta name="description" content="Share your shoot details and preferred date. All shoots require approval.">
+<meta property="og:title" content="Request a Shoot | Elite Exposures">
+<meta property="og:description" content="Share your shoot details and preferred date. All shoots require approval.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://eliteexposuresbyserg.github.io/contact.html"><meta property="og:url" content="https://eliteexposuresbyserg.github.io/contact.html"><meta property="og:image" content="https://eliteexposuresbyserg.github.io/assets/hero-651.webp">
+<link rel="icon" type="image/png" href="assets/elite-exposures.png">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<button hidden id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links" aria-label="Primary"><a href="portfolio.html">Portfolio</a>
+<a href="services.html">Services</a>
+<a href="apparel.html">Apparel</a>
+<a href="about.html">About</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+<a class="brand" href="index.html" aria-label="Elite Exposures home"><img src="assets/elite-exposures.png" width="736" height="292" alt="Elite Exposures"></a>
+<div class="right"><a href="mailto:eliteexposuresbyserg@gmail.com">Get in touch</a><a class="button arrow" href="contact.html">Request a Shoot</a></div>
+</header>
+<main id="main">
+<section class="contact">
+<div><p class="label">Get in touch</p><h1>Request<br><em>a shoot.</em></h1>
+<p>Every shoot requires approval. Requesting a date does not confirm a booking.</p>
+<a class="email" href="mailto:eliteexposuresbyserg@gmail.com">eliteexposuresbyserg@gmail.com</a></div>
+<script src="inquiry.js" defer></script>
+<form method="dialog" data-delivery="email">
+<p id="errors" class="full" role="alert"></p>
+<label>Name<input required maxlength="120" name="name" autocomplete="name"></label>
+<label>Email<input required type="email" maxlength="254" name="email" autocomplete="email"></label>
+<label>Shoot type<select required name="type"><option value="">Select type</option><option>Automotive</option><option>Portraits</option><option>Lifestyle</option><option>Commercial &amp; Events</option><option>Other</option></select></label>
+<label>Preferred date<input required type="date" name="date"></label>
+<label class="full">Location<input required maxlength="240" name="location"></label>
+<label class="full">Message<textarea required maxlength="4000" name="message" rows="4"></textarea></label>
+<p id="instructions" class="full">Open your draft, then press Send in your email app to request a shoot.</p>
+<button class="button light" type="submit" disabled>Open email draft</button>
+<button class="button" type="button" id="copy" hidden>Copy request</button>
+<label class="full" id="manual" hidden>Copy these details into your email<textarea readonly rows="7"></textarea></label>
+<p class="full" role="status"></p></form></section></main>
+<footer><a class="brand" href="index.html"><img src="assets/elite-exposures.png" width="736" height="292" alt="Elite Exposures"></a>
+<span>Photography · Cinematography · Streetwear</span><a href="contact.html" class="arrow">Contact</a>
+<span>© 2026 Elite Exposures</span></footer>
+</body></html>
