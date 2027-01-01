@@ -1,5 +1,10 @@
 const form = document.querySelector('form');
 if (form) {
+  const type = form.elements.type;
+  const category = new URLSearchParams(location.search).get('type');
+  if (!type.value && [...type.options].some(option => option.value === category)) {
+    type.value = category;
+  }
   const date = new Date();
   date.setMinutes(date.getMinutes() - date.getTimezoneOffset());
   form.elements.date.min = date.toISOString().slice(0, 10);
@@ -60,7 +65,13 @@ if (form) {
     status.textContent = '';
   });
 
+  function firstInvalid() {
+    return fields.filter(field => !validate(field))[0];
+  }
+
   copy.onclick = async () => {
+    const invalid = firstInvalid();
+    if (invalid) return invalid.focus();
     const details = requestText();
     try {
       await navigator.clipboard.writeText(details);
@@ -76,8 +87,8 @@ if (form) {
 
   form.onsubmit = async event => {
     event.preventDefault();
-    const invalid = fields.filter(field => !validate(field));
-    if (invalid.length) return invalid[0].focus();
+    const invalid = firstInvalid();
+    if (invalid) return invalid.focus();
     if (send.disabled) return;
     if (!online) {
       const draft = address + '?subject=Elite%20Exposures%20shoot%20request&body=' +
